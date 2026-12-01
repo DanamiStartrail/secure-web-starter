@@ -1,0 +1,20 @@
+# Environment & Secrets (Wajib diabaikan)
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Dependencies & Build
+node_modules/
+vendor/
+__pycache__/
+*.pyc
+dist/
+build/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
