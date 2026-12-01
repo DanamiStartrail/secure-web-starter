@@ -1,0 +1,19 @@
+{
+  "name": "secure-web-starter",
+  "version": "1.0.0",
+  "description": "Security-hardened Express.js starter template aligned with OWASP Top 10",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "audit:sec": "npm audit --audit-level=moderate"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^8.0.0",
+    "zod": "^3.23.8"
+  }
+}
